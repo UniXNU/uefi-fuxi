@@ -1,0 +1,19 @@
+# EDK II workspace and firmware packaging outputs
+/Build/
+/Conf/
+/Mu-*.img
+/Mu-*.bin
+bootpayload.bin
+/BootShim/BootShim.bin
+/BootShim/BootShim.elf
+/Platforms/Xiaomi/shengPkg/Include/BootResetCore.h
+
+# Local device captures and stock firmware inputs
+/fuxi-shell-inputs/
+
+# Python and editor files
+__pycache__/
+*.pyc
+/.venv/
+.vscode/
+*:Zone.Identifier
